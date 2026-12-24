@@ -1,4 +1,5 @@
-/* SubTrack v1.1 app.js — offline subscription manager UI. Data: localStorage.
+/* SubTrack v1.1.1 app.js — ساخته شده توسط موز کینگدوم / ساخته شده توسط موز کینگدوم / Created by Moz Kingdom.
+   Offline subscription manager UI. Data: localStorage.
    Uses window.STCore contracts; every newer core function is guarded with a
    local fallback so a missing/older core can never white-screen the UI. */
 (function () {
@@ -7,7 +8,7 @@ var C = window.STCore || {};
 var LS_KEY = 'subtrack.v1';            /* same key as v1.0: update keeps data */
 var LS_BAK = 'subtrack.v1.bak';        /* last good state */
 var LS_PREIMPORT = 'subtrack.v1.preimport';
-var VERSION = '1.1';
+var VERSION = '1.1.1';
 var STATUSES = ['active', 'paused', 'cancelled', 'archived'];
 var MONTH_FREQ = { monthly: 1, bimonthly: 2, quarterly: 3, semiannual: 6, annual: 12, biennial: 24 };
 
@@ -1533,7 +1534,9 @@ function aboutHTML() {
   return '<div class="page anim-in"><div class="about-hero"><div class="logo-mark">' + icon('calendar', 'ic--lg') + '</div>' +
     '<div class="ob-logo">Sub<span class="accent">Track</span></div><p class="muted">' + esc(t('tagline')) + '</p>' +
     '<div class="app-version">' + esc(t('about_version', { version: VERSION })) + '</div></div>' +
-    '<div class="card card--pad mt-16"><p>' + esc(t('about_body')) + '</p></div></div>';
+    '<div class="card card--pad mt-16"><p>' + esc(t('about_body')) + '</p>' +
+    '<p class="mt-12 bold">' + esc(t('about_team')) + '</p>' +
+    '<p class="mt-12">' + esc(t('about_support')) + ' <a class="ltr" dir="ltr" href="mailto:mozkingdom@gmail.com">mozkingdom@gmail.com</a></p></div></div>';
 }
 
 /* ---------- modal ---------- */

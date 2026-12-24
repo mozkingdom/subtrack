@@ -1,5 +1,5 @@
 /*
- * SubTrack core logic — pure JS, no DOM. ES2019, safe for older Android WebView
+ * SubTrack core logic — ساخته شده توسط موز کینگدوم / ساخته شده توسط موز کینگدوم / Created by Moz Kingdom. Pure JS, no DOM. ES2019, safe for older Android WebView
  * (no optional chaining / nullish coalescing / Array.at / structuredClone).
  * Money is always integer minor units. Dates are 'YYYY-MM-DD' strings handled
  * at UTC noon so time zones / DST can never shift a day.

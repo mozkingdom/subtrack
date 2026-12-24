@@ -1,3 +1,4 @@
+/* SubTrack — ساخته شده توسط موز کینگدوم / ساخته شده توسط موز کینگدوم / Created by Moz Kingdom. */
 /*
  * SubTrack translations. en + fa are complete with IDENTICAL key sets (tested);
  * the other 38 languages in ST_LANGS are planned (complete:false) and the UI
@@ -167,6 +168,8 @@
       "privacy_body": "SubTrack works fully offline. Your subscriptions, payments and settings are stored only on this device. There is no account, no analytics and no tracking, and the app does not ask for internet access. A backup file leaves the device only when you export or share it yourself.",
       "about_body": "SubTrack keeps every subscription, membership and recurring bill in one calm place, with reminders before each renewal and clear monthly and yearly totals.",
       "about_version": "Version {version}",
+      "about_team": "Developer team: Moz Kingdom",
+      "about_support": "Support & feedback email:",
       "toast_saved": "Saved",
       "toast_added": "Subscription added",
       "toast_updated": "Subscription updated",
@@ -543,6 +546,8 @@
       "privacy_body": "ساب‌ترک کاملاً آفلاین کار می‌کند. اشتراک‌ها، پرداخت‌ها و تنظیماتت فقط روی همین گوشی ذخیره می‌شود. حساب کاربری، تحلیل رفتار و ردیابی در کار نیست و برنامه دسترسی به اینترنت نمی‌خواهد. فایل پشتیبان فقط وقتی از گوشی بیرون می‌رود که خودت خروجی بگیری یا به اشتراک بگذاری.",
       "about_body": "ساب‌ترک همه اشتراک‌ها، عضویت‌ها و قبض‌های دوره‌ای را یک‌جا و مرتب نگه می‌دارد؛ با یادآوری پیش از هر تمدید و مجموع روشن ماهانه و سالانه.",
       "about_version": "نسخه {version}",
+      "about_team": "تیم سازنده: Moz Kingdom",
+      "about_support": "پشتیبانی، نظرها و انتقادها:",
       "toast_saved": "ذخیره شد",
       "toast_added": "اشتراک اضافه شد",
       "toast_updated": "اشتراک به‌روزرسانی شد",
