@@ -46,7 +46,7 @@ SubTrack is designed to keep your financial reminders on your device. The Androi
 
 ## Download
 
-Download the Android APK from the [v1.1 release](https://github.com/mozkingdom/subtrack/releases/tag/v1.1.1):
+Download the Android APK from the [v1.1.1 release](https://github.com/mozkingdom/subtrack/releases/tag/v1.1.1):
 
 - **File:** `subtrack-v1.1.1.apk`
 - **Version:** 1.1.1
